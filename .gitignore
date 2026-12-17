@@ -1,0 +1,24 @@
+*.iml
+.gradle
+.idea/
+.kotlin/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Firebase
+google-services.json
+
+# Android signing
+*.jks
+*.keystore
+keystore.properties
+
+# Local secrets
+.env
+.env.*
+!.env.example
+secrets.properties
